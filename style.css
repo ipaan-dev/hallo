@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: red;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 450px;
+    padding: 25px;
+    border: 2px solid red;
+    box-shadow: 0 0 25px red;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 35px;
+    animation: kedip 0.7s infinite;
+}
+
+.virus {
+    font-size: 90px;
+    margin: 25px;
+    animation: putar 2s infinite linear;
+}
+
+h2 {
+    margin: 15px;
+}
+
+p {
+    margin: 15px;
+    color: white;
+}
+
+.bar {
+    width: 100%;
+    height: 20px;
+    border: 1px solid red;
+    margin-top: 20px;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: red;
+    transition: width 0.2s;
+}
+
+button {
+    background: red;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#akhir {
+    color: lime;
+    font-size: 35px;
+}
+
+@keyframes kedip {
+    50% { opacity: 0.3; }
+}
+
+@keyframes putar {
+    to { transform: rotate(360deg); }
+}
